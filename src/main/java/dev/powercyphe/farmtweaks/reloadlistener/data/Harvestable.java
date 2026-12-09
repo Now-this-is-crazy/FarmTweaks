@@ -70,12 +70,12 @@ public record Harvestable(boolean altHarvest, List<PropertySet> required, Either
         return stemCrop(new ExperienceDrop(3, 5, 0.3F, ExperienceDrop.CropCondition.HAS_STEM));
     }
 
-    public static Optional<BlockState> getHarvested(BlockState state) {
+    public static Optional<BlockState> getHarvested(BlockState state, boolean isAltHarvest) {
         Block block = state.getBlock();
 
         if (VALUES.containsKey(block)) {
             var harvestable = VALUES.get(block);
-            boolean canHarvest = true;
+            boolean canHarvest = !isAltHarvest || harvestable.altHarvest;
 
             for (var check : harvestable.required()) {
                 if (!check.in(state)) {

@@ -86,7 +86,7 @@ public class AlternateHoeUseEvent implements ItemEvents.UseOnCallback {
 
     public static boolean tryHarvest(ServerLevel level, ServerPlayer player, BlockState state, BlockPos blockPos, ItemStack heldStack) {
         Block block = state.getBlock();
-        Optional<BlockState> harvested = Harvestable.getHarvested(state);
+        Optional<BlockState> harvested = Harvestable.getHarvested(state, true);
 
         if (harvested.isPresent()) {
             BlockEntity blockEntity = level.getBlockEntity(blockPos);
