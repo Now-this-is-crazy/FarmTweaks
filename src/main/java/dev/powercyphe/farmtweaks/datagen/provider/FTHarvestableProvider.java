@@ -3,7 +3,6 @@ package dev.powercyphe.farmtweaks.datagen.provider;
 import dev.powercyphe.farmtweaks.compat.FTBuiltInCompat;
 import dev.powercyphe.farmtweaks.datagen.FTDynamicRegistryProvider;
 import dev.powercyphe.farmtweaks.init.FTRegistries;
-import dev.powercyphe.farmtweaks.mixin.accessor.IntegerPropertyAccessor;
 import dev.powercyphe.farmtweaks.reloadlistener.data.Harvestable;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.core.HolderLookup;

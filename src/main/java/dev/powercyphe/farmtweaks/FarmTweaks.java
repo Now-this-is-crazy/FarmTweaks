@@ -9,6 +9,7 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.event.player.ItemEvents;
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
 import net.fabricmc.fabric.api.item.v1.BlockTransformerEvents;
+import net.fabricmc.fabric.api.item.v1.DefaultItemComponentEvents;
 import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.packs.PackType;
@@ -47,6 +48,8 @@ public class FarmTweaks implements ModInitializer {
 		ItemEvents.USE_ON.register(new BonemealDuplicationEvent());
 		ItemEvents.USE_ON.register(new BonemealGrowEvent());
 		ItemEvents.USE_ON.register(new ReplenishableEvent());
+
+		DefaultItemComponentEvents.MODIFY.register(new DispenseBehaviorEvent());
 
 		PlayerBlockBreakEvents.BEFORE.register(CropExperienceEvent.INSTANCE);
 		PlayerBlockBreakEvents.AFTER.register(CropExperienceEvent.INSTANCE);

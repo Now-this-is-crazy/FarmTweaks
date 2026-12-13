@@ -9,7 +9,6 @@
     "FarmlandBlockMixin",
     "accessor.IntegerPropertyAccessor",
     "accessor.LeavesBlockAccessor",
-    "dispenser.MinecraftServerMixin",
     "leafdecay.LeavesBlockMixin",
     "path.BlockTransformerMixin",
     "tree.SaplingBlockMixin"

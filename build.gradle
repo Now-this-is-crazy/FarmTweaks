@@ -13,6 +13,7 @@ base {
 fabricApi {
 	configureDataGeneration() {
 		client = true;
+		modId = "farmtweaks"
 	}
 }
 

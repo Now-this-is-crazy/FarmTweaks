@@ -42,7 +42,7 @@ public class ReplenishableEvent implements ItemEvents.UseOnCallback {
                         player.swing(hand, SwingAnimation.DEFAULT, true);
                     }
 
-                    serverLevel.playSound(null, blockPos, SoundEvents.MOSS_PLACE, SoundSource.BLOCKS, 1f, 1f);
+                    serverLevel.playSound(null, blockPos, SoundEvents.MOSS.placeSound().get(), SoundSource.BLOCKS, 1f, 1f);
                     serverLevel.sendParticles(ParticleTypes.COMPOSTER, blockPos.getX() + 0.5, blockPos.getY() + 1.025, blockPos.getZ() + 0.5, 7, 0.25, 0.02, 0.25, 1);
 
                     serverLevel.setBlockAndUpdate(blockPos, opt.get());
